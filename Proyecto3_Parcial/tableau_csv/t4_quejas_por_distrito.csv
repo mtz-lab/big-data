@@ -1,0 +1,144 @@
+﻿distrito,tipo_queja,quejas
+BRONX,Rodents/Insects/Garbage,300
+BRONX,Food Spoiled,176
+BRONX,Bare Hands in Contact w/ Food,103
+BRONX,Food Contaminated,96
+BRONX,Food Contains Foreign Object,57
+BRONX,Kitchen/Food Prep Area,54
+BRONX,No Permit or License,50
+BRONX,Food Worker Hygiene,48
+BRONX,Food Temperature,48
+BRONX,Letter Grading,40
+BRONX,Toilet Facility,36
+BRONX,Food Protection,35
+BRONX,Odor,32
+BRONX,Pet/Animal,25
+BRONX,Food Preparation Location,16
+BRONX,Food Worker Activity,16
+BRONX,Handwashing,10
+BRONX,Dishwashing/Utensils,5
+BRONX,Allergy Information,5
+BRONX,Facility Construction,5
+BRONX,Sewage,4
+BRONX,Toxic Chemical/Material,4
+BRONX,Permit/License/Certificate,3
+BRONX,Water,3
+BRONX,Ventilation,3
+BRONX,Pesticide,3
+BRONX,Food Worker Illness,3
+BRONX,Sodium Warning,1
+BROOKLYN,Rodents/Insects/Garbage,1118
+BROOKLYN,Pet/Animal,456
+BROOKLYN,Letter Grading,343
+BROOKLYN,Food Spoiled,339
+BROOKLYN,No Permit or License,210
+BROOKLYN,Food Contaminated,183
+BROOKLYN,Bare Hands in Contact w/ Food,175
+BROOKLYN,Kitchen/Food Prep Area,143
+BROOKLYN,Food Contains Foreign Object,133
+BROOKLYN,Odor,114
+BROOKLYN,Food Temperature,101
+BROOKLYN,Food Worker Hygiene,97
+BROOKLYN,Toilet Facility,93
+BROOKLYN,Food Protection,65
+BROOKLYN,Permit/License/Certificate,54
+BROOKLYN,Food Preparation Location,53
+BROOKLYN,Ventilation,25
+BROOKLYN,Dishwashing/Utensils,24
+BROOKLYN,Handwashing,18
+BROOKLYN,Food Worker Activity,16
+BROOKLYN,Sewage,13
+BROOKLYN,Allergy Information,12
+BROOKLYN,Food Worker Illness,10
+BROOKLYN,Sign,9
+BROOKLYN,Toxic Chemical/Material,9
+BROOKLYN,Facility Construction,9
+BROOKLYN,Plumbing,5
+BROOKLYN,Water,3
+BROOKLYN,Pesticide,3
+BROOKLYN,Sodium Warning,2
+BROOKLYN,Milk Not Pasteurized,1
+MANHATTAN,Rodents/Insects/Garbage,1235
+MANHATTAN,Pet/Animal,896
+MANHATTAN,Letter Grading,414
+MANHATTAN,Food Spoiled,255
+MANHATTAN,Food Contaminated,187
+MANHATTAN,Bare Hands in Contact w/ Food,180
+MANHATTAN,Food Contains Foreign Object,167
+MANHATTAN,Kitchen/Food Prep Area,149
+MANHATTAN,Toilet Facility,130
+MANHATTAN,No Permit or License,127
+MANHATTAN,Food Temperature,127
+MANHATTAN,Odor,118
+MANHATTAN,Food Worker Hygiene,117
+MANHATTAN,Food Protection,93
+MANHATTAN,Food Preparation Location,55
+MANHATTAN,Permit/License/Certificate,42
+MANHATTAN,Dishwashing/Utensils,36
+MANHATTAN,Handwashing,30
+MANHATTAN,Allergy Information,28
+MANHATTAN,Facility Construction,23
+MANHATTAN,Food Worker Activity,20
+MANHATTAN,Plumbing,18
+MANHATTAN,Sewage,14
+MANHATTAN,Ventilation,14
+MANHATTAN,Food Worker Illness,13
+MANHATTAN,Toxic Chemical/Material,12
+MANHATTAN,Water,12
+MANHATTAN,Pesticide,9
+MANHATTAN,Sign,7
+MANHATTAN,Sodium Warning,2
+QUEENS,Rodents/Insects/Garbage,864
+QUEENS,Food Spoiled,322
+QUEENS,Letter Grading,229
+QUEENS,Bare Hands in Contact w/ Food,172
+QUEENS,Food Contaminated,170
+QUEENS,No Permit or License,152
+QUEENS,Pet/Animal,133
+QUEENS,Food Contains Foreign Object,127
+QUEENS,Kitchen/Food Prep Area,121
+QUEENS,Food Temperature,89
+QUEENS,Food Worker Hygiene,80
+QUEENS,Food Protection,55
+QUEENS,Toilet Facility,54
+QUEENS,Odor,48
+QUEENS,Food Preparation Location,43
+QUEENS,Permit/License/Certificate,28
+QUEENS,Handwashing,22
+QUEENS,Dishwashing/Utensils,19
+QUEENS,Food Worker Activity,16
+QUEENS,Ventilation,12
+QUEENS,Facility Construction,12
+QUEENS,Toxic Chemical/Material,11
+QUEENS,Allergy Information,10
+QUEENS,Food Worker Illness,8
+QUEENS,Pesticide,5
+QUEENS,Sewage,4
+QUEENS,Water,2
+QUEENS,Plumbing,2
+QUEENS,Sign,1
+QUEENS,Milk Not Pasteurized,1
+STATEN ISLAND,Rodents/Insects/Garbage,163
+STATEN ISLAND,Food Spoiled,52
+STATEN ISLAND,Bare Hands in Contact w/ Food,32
+STATEN ISLAND,Letter Grading,22
+STATEN ISLAND,Food Contaminated,19
+STATEN ISLAND,Toilet Facility,18
+STATEN ISLAND,Food Protection,17
+STATEN ISLAND,Food Temperature,17
+STATEN ISLAND,Food Worker Hygiene,16
+STATEN ISLAND,Kitchen/Food Prep Area,16
+STATEN ISLAND,No Permit or License,14
+STATEN ISLAND,Food Contains Foreign Object,13
+STATEN ISLAND,Handwashing,6
+STATEN ISLAND,Permit/License/Certificate,6
+STATEN ISLAND,Food Worker Activity,5
+STATEN ISLAND,Food Preparation Location,5
+STATEN ISLAND,Odor,4
+STATEN ISLAND,Dishwashing/Utensils,4
+STATEN ISLAND,Ventilation,3
+STATEN ISLAND,Pet/Animal,3
+STATEN ISLAND,Sewage,3
+STATEN ISLAND,Food Worker Illness,3
+STATEN ISLAND,Facility Construction,2
+STATEN ISLAND,Toxic Chemical/Material,1
